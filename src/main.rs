@@ -3,7 +3,7 @@ use repro::display;
 use repro::oci;
 
 use anyhow::Result;
-use clap::{Parser, Subcommand};
+use clap::{CommandFactory, Parser, Subcommand};
 use std::path::PathBuf;
 
 #[derive(Parser)]
@@ -102,6 +102,15 @@ struct AnalyzeArgs {
 }
 
 fn main() -> Result<()> {
+    if std::env::args().nth(1).as_deref() == Some("completions") {
+        clap_complete::generate(
+            clap_complete_nushell::Nushell,
+            &mut Cli::command(),
+            "repro",
+            &mut std::io::stdout(),
+        );
+        return Ok(());
+    }
     init_tracing();
     let cli = Cli::parse();
     match cli.command {
