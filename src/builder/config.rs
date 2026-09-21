@@ -78,6 +78,7 @@ impl Default for BuildParams {
     }
 }
 
+/// Resolves raw parameters, environment defaults, and runtime discovery into a build config.
 pub fn resolve_config(params: BuildParams, resolver: &dyn RuntimeResolver) -> Result<BuildConfig> {
     let resolved = resolve_runtime(params.runtime.as_deref(), resolver)?;
     let runtime = resolved.name;

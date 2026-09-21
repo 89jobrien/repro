@@ -3,12 +3,12 @@ title: Repro Codebase Overview
 tags: [summary, architecture]
 ---
 
-# Repro Codebase Overview
+## Repro Codebase Overview
 
 Reproducible container image builder and OCI tarball analyzer. Single Rust binary
 with two subcommands: `build` and `analyze`.
 
-## Modules
+### Modules
 
 - **main.rs** — CLI via clap. [[Cli]] parses into [[Commands]] enum, dispatching to
   [[builder-module]] or [[oci-module]].
@@ -19,7 +19,7 @@ with two subcommands: `build` and `analyze`.
 - **oci.rs** — [[parse-tarball]] does DFS from index.json. [[ManifestInfo]] is the
   primary output. [[verify-digest]] checks SHA-256 against expected value.
 
-## Data Flow
+### Data Flow
 
 1. CLI args -> [[BuildParams]] -> [[Builder]] (resolution + validation)
 2. [[Builder]]::build() -> shell out to docker/podman -> OCI tarball on disk

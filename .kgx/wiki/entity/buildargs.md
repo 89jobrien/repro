@@ -4,7 +4,7 @@ source_document: src_main
 tags: [entity, struct, clap]
 ---
 
-# BuildArgs
+## BuildArgs
 
 Clap-derived struct for the `build` subcommand. Fields map to CLI flags:
 
@@ -16,7 +16,7 @@ Clap-derived struct for the `build` subcommand. Fields map to CLI flags:
 - `rootless` — Podman-only
 - `buildkit_args` / `buildx_args` — runtime-specific pass-through
 
-## Relations
+### Relations
 
 - consumed_by → [[Builder]]
 - converts_to → [[BuildParams]]

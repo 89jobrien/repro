@@ -11,6 +11,7 @@ pub struct ResolvedRuntime {
 
 /// Resolve a runtime name to an absolute binary path.
 pub trait RuntimeResolver: Send + Sync {
+    /// Locates `name` and returns its absolute executable path.
     fn resolve(&self, name: &str) -> Result<ResolvedRuntime>;
 }
 
@@ -35,6 +36,7 @@ pub struct MockResolver {
 
 #[cfg(any(test, feature = "testutil"))]
 impl MockResolver {
+    /// Returns a resolver that maps every runtime name to `path`.
     pub fn new(path: PathBuf) -> Self {
         Self { path }
     }

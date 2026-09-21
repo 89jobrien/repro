@@ -1,3 +1,5 @@
+//! Fuzzes display truncation across boundary and unbounded lengths.
+
 #![no_main]
 use libfuzzer_sys::fuzz_target;
 

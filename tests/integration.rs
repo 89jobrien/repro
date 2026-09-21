@@ -1,9 +1,9 @@
+//! Integration tests for builder command generation and OCI tarball parsing.
+
 use repro::builder::{BuildParams, Builder, MockResolver, MockRunner};
 use repro::oci;
 use repro::testutil::OciTarballFixture;
-// ---------------------------------------------------------------------------
 // Builder + MockRunner + MockResolver: no docker/podman needed
-// ---------------------------------------------------------------------------
 
 #[test]
 fn mock_runner_captures_docker_commands() {
@@ -87,9 +87,7 @@ fn build_params_default_has_sensible_values() {
     assert_eq!(params.context, ".");
 }
 
-// ---------------------------------------------------------------------------
-// Builder dry-run (ProcessRunner path, needs real docker)
-// ---------------------------------------------------------------------------
+// Builder dry-run runtime resolution (needs a real Docker executable)
 
 #[test]
 fn builder_dry_run_resolves() {
@@ -114,9 +112,7 @@ fn builder_dry_run_resolves() {
     builder.build().expect("dry build should succeed");
 }
 
-// ---------------------------------------------------------------------------
 // OCI tarball fixture tests
-// ---------------------------------------------------------------------------
 
 #[test]
 fn fixture_default_tarball_parses() {

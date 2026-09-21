@@ -3,12 +3,12 @@ title: OCI Tarball Analysis
 tags: [topic, architecture]
 ---
 
-# OCI Tarball Analysis
+## OCI Tarball Analysis
 
 The `analyze` subcommand provides structural inspection and integrity verification
 of OCI tarballs.
 
-## Algorithm
+### Algorithm
 
 [[parse-tarball]] performs DFS traversal:
 
@@ -18,13 +18,13 @@ of OCI tarballs.
 4. Verify integrity via [[verify-digest]]
 5. Recurse into child manifests
 
-## Handling Quirks
+### Handling Quirks
 
 - Gzip auto-detection for compressed layers
 - `./` prefix variations in tar entry paths
 - Multi-arch images via [[PlatformSpec]] in descriptors
 
-## Output
+### Output
 
 Prints a tree of manifests with:
 

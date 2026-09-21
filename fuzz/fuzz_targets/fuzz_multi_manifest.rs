@@ -1,3 +1,5 @@
+//! Fuzzes OCI traversal with a valid index pointing to arbitrary manifest bytes.
+
 #![no_main]
 use libfuzzer_sys::fuzz_target;
 use std::io::Write;

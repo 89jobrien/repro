@@ -4,7 +4,7 @@ source_document: src_main
 tags: [entity, module]
 ---
 
-# builder module
+## builder module
 
 `src/builder.rs` — contains all build orchestration logic:
 

@@ -1,3 +1,5 @@
+//! Library API for reproducible image builds and OCI tarball analysis.
+
 pub mod builder;
 pub mod display;
 pub mod oci;

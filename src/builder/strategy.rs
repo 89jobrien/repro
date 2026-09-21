@@ -12,6 +12,7 @@ pub struct CommandSpec {
 
 /// Runtime-specific command construction strategy.
 pub trait RuntimeStrategy {
+    /// Constructs the ordered runtime commands required for `config`.
     fn build_commands(&self, config: &BuildConfig) -> Vec<CommandSpec>;
 }
 

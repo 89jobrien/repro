@@ -93,7 +93,7 @@ CLI flags take precedence over environment variables.
 
 Hexagonal architecture with injected dependencies for testability.
 
-```
+```text
 src/
   main.rs              CLI entry point (clap)
   lib.rs               Public API re-exports

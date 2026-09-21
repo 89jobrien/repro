@@ -4,7 +4,7 @@ source_document: src_oci
 tags: [entity, struct]
 ---
 
-# PlatformSpec
+## PlatformSpec
 
 Describes the target platform for a manifest:
 
@@ -13,6 +13,6 @@ Describes the target platform for a manifest:
 
 Used in multi-arch OCI images to select the correct manifest.
 
-## Relations
+### Relations
 
 - contained_in → [[ManifestDescriptor]], [[ManifestInfo]]

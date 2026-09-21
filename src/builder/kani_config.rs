@@ -1,3 +1,5 @@
+//! Kani proofs for build configuration resolution invariants.
+
 use super::resolve_use_cache;
 
 #[kani::proof]

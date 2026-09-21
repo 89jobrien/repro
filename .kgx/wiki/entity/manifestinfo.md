@@ -4,7 +4,7 @@ source_document: src_oci
 tags: [entity, struct]
 ---
 
-# ManifestInfo
+## ManifestInfo
 
 Deserialized manifest data. Fields:
 
@@ -15,7 +15,7 @@ Deserialized manifest data. Fields:
 - `platform` — optional [[PlatformSpec]]
 - `manifests` — child [[ManifestDescriptor]] list (for index manifests)
 
-## Relations
+### Relations
 
 - produced_by → [[parse-manifest]]
 - contains → [[ManifestDescriptor]], [[PlatformSpec]]

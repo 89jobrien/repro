@@ -4,7 +4,7 @@ source_document: src_builder
 tags: [entity, struct, core]
 ---
 
-# Builder
+## Builder
 
 Central orchestration struct. Created via `Builder::new(params)` which:
 
@@ -14,14 +14,14 @@ Central orchestration struct. Created via `Builder::new(params)` which:
 
 Exposes `build()` method that dispatches to [[docker-build]] or [[podman-build]].
 
-## Fields
+### Fields
 
 - `context`, `runtime`, `rootless`, `buildkit_image`
 - `source_date_epoch`, `file`, `output`, `tag`
 - `build_arg`, `annotation`, `platform`
 - `dry`, `buildkit_args`, `buildx_args`
 
-## Relations
+### Relations
 
 - resolves_from → [[BuildParams]]
 - calls → [[docker-build]], [[podman-build]]

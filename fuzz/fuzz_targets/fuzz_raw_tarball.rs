@@ -1,3 +1,5 @@
+//! Fuzzes OCI parsing with arbitrary raw tarball bytes.
+
 #![no_main]
 use libfuzzer_sys::fuzz_target;
 use std::io::Write;

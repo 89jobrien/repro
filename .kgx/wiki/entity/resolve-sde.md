@@ -4,7 +4,7 @@ source_document: src_builder
 tags: [entity, function]
 ---
 
-# resolve_sde
+## resolve_sde
 
 Resolves the [[SOURCE-DATE-EPOCH]] value. Priority:
 
@@ -15,7 +15,7 @@ Resolves the [[SOURCE-DATE-EPOCH]] value. Priority:
 
 Supports formats: RFC3339 (`2024-01-01T00:00:00Z`), ISO datetime, ISO date.
 
-## Relations
+### Relations
 
 - called_by → [[Builder]]
 - produces → [[SOURCE-DATE-EPOCH]]

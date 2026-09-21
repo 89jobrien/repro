@@ -1,6 +1,5 @@
 //! Reproducible container image builder.
 //!
-//! Organized as hexagonal architecture:
 //! - **Ports**: `CommandRunner`, `IdempotentRunner`, `RuntimeResolver`, `RuntimeStrategy`
 //! - **Adapters**: `ProcessRunner`, `DryRunner`, `MockRunner`, `WhichResolver`, `MockResolver`
 //! - **Domain**: `BuildConfig`, `BuildParams`, `resolve_config`

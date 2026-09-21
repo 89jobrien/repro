@@ -1,3 +1,5 @@
+//! Command-line interface for reproducible image builds and OCI tarball analysis.
+
 use repro::builder;
 use repro::display;
 use repro::oci;

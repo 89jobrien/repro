@@ -4,11 +4,11 @@ source_document: src_main
 tags: [entity, struct, clap]
 ---
 
-# Cli
+## Cli
 
 Top-level clap `Parser` struct. Dispatches to [[Commands]] enum variants.
 
-## Relations
+### Relations
 
 - contains → [[Commands]]
 - defined_in → [[builder-module]], [[oci-module]]

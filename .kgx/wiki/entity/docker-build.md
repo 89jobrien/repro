@@ -4,7 +4,7 @@ source_document: src_builder
 tags: [entity, function]
 ---
 
-# docker_build
+## docker_build
 
 Docker execution path. Steps:
 
@@ -13,7 +13,7 @@ Docker execution path. Steps:
 3. Injects `SOURCE_DATE_EPOCH` as `--build-arg`
 4. Passes `--buildx-args` through
 
-## Relations
+### Relations
 
 - called_by → [[Builder]]
 - uses_concept → [[rewrite-timestamp]], [[SOURCE-DATE-EPOCH]]

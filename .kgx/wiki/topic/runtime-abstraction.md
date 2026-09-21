@@ -3,11 +3,11 @@ title: Runtime Abstraction
 tags: [topic, architecture]
 ---
 
-# Runtime Abstraction
+## Runtime Abstraction
 
 `repro` supports two container runtimes with a single CLI interface.
 
-## Resolution Chain
+### Resolution Chain
 
 [[resolve-runtime]] determines which runtime to use:
 
@@ -15,14 +15,14 @@ tags: [topic, architecture]
 2. `REPRO_RUNTIME` env var
 3. Auto-detect on PATH (docker first, then podman)
 
-## Execution Paths
+### Execution Paths
 
 | Runtime | Function         | Mechanism                                            |
 | ------- | ---------------- | ---------------------------------------------------- |
 | Docker  | [[docker-build]] | `docker buildx build` with named builder             |
 | Podman  | [[podman-build]] | `podman run` + `buildctl-daemonless.sh` in container |
 
-## Constraint Enforcement
+### Constraint Enforcement
 
 - `--rootless` — Podman-only (error if Docker selected)
 - `--buildkit-args` — Podman-only pass-through

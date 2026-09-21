@@ -4,7 +4,7 @@ source_document: src_builder
 tags: [entity, function]
 ---
 
-# resolve_runtime
+## resolve_runtime
 
 Resolution priority:
 
@@ -14,6 +14,6 @@ Resolution priority:
 
 Returns absolute path to the runtime binary.
 
-## Relations
+### Relations
 
 - called_by → [[Builder]]

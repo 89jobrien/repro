@@ -1,3 +1,5 @@
+//! Fuzzes OCI parsing with arbitrary bytes stored as `index.json` in a valid tar archive.
+
 #![no_main]
 use libfuzzer_sys::fuzz_target;
 use std::io::Write;

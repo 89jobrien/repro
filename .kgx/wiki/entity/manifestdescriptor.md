@@ -4,7 +4,7 @@ source_document: src_oci
 tags: [entity, struct]
 ---
 
-# ManifestDescriptor
+## ManifestDescriptor
 
 A reference to a child manifest within an OCI index. Fields:
 
@@ -14,7 +14,7 @@ A reference to a child manifest within an OCI index. Fields:
 
 Used by [[parse-tarball]] to drive DFS traversal.
 
-## Relations
+### Relations
 
 - contained_in → [[ManifestInfo]]
 - references → [[PlatformSpec]]

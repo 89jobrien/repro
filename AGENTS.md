@@ -165,7 +165,7 @@ mod tests {
 
 ### Single-Crate Layout
 
-```
+```text
 repro/
 ├── src/
 │   ├── main.rs           # CLI entry point (clap-derived)

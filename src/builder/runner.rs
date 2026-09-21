@@ -5,14 +5,16 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 use tracing::{debug, info};
 
-/// Execute a shell command.
+/// Executes a command represented as an executable followed by arguments.
 pub trait CommandRunner: Send + Sync {
+    /// Reports process launch and nonzero-exit failures.
     fn run(&self, cmd: &[String]) -> Result<()>;
 }
 
 /// Execute a command where failure is expected/ignored (e.g. idempotent setup).
 /// Only Docker needs this (for `buildx create`).
 pub trait IdempotentRunner: CommandRunner {
+    /// Discards process launch and exit-status failures.
     fn run_no_check(&self, cmd: &[String]);
 }
 
@@ -80,12 +82,14 @@ impl Default for MockRunner {
 
 #[cfg(any(test, feature = "testutil"))]
 impl MockRunner {
+    /// Returns an empty command-capturing runner.
     pub fn new() -> Self {
         Self {
             commands: std::sync::Mutex::new(Vec::new()),
         }
     }
 
+    /// Returns a snapshot of the commands captured so far.
     pub fn commands(&self) -> Vec<Vec<String>> {
         self.commands.lock().unwrap().clone()
     }

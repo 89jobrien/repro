@@ -4,7 +4,7 @@ source_document: src_main
 tags: [entity, struct, clap]
 ---
 
-# AnalyzeArgs
+## AnalyzeArgs
 
 Clap-derived struct for the `analyze` subcommand:
 
@@ -12,6 +12,6 @@ Clap-derived struct for the `analyze` subcommand:
 - `expected_image_digest` — optional digest to verify
 - `show_contents` — whether to print layer contents
 
-## Relations
+### Relations
 
 - consumed_by → [[parse-tarball]]

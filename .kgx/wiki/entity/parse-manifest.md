@@ -4,7 +4,7 @@ source_document: src_oci
 tags: [entity, function]
 ---
 
-# parse_manifest
+## parse_manifest
 
 Extracts a single manifest from the tarball:
 
@@ -13,7 +13,7 @@ Extracts a single manifest from the tarball:
 3. Computes SHA-256 digest
 4. Deserializes JSON into [[ManifestInfo]]
 
-## Relations
+### Relations
 
 - called_by → [[parse-tarball]]
 - produces → [[ManifestInfo]]

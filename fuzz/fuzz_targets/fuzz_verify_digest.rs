@@ -1,3 +1,5 @@
+//! Fuzzes digest verification with arbitrary UTF-8 manifest and expected digests.
+
 #![no_main]
 use libfuzzer_sys::fuzz_target;
 

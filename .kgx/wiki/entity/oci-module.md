@@ -4,7 +4,7 @@ source_document: src_main
 tags: [entity, module]
 ---
 
-# oci module
+## oci module
 
 `src/oci.rs` — contains all OCI tarball analysis logic:
 

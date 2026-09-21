@@ -1,3 +1,5 @@
+//! Kani proofs for OCI path normalization and digest comparison predicates.
+
 use super::normalize_path;
 
 // normalize_path: the format!() calls are too heavy for Kani.
